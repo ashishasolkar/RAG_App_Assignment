@@ -1,0 +1,43 @@
+# prompt_ = ChatPromptTemplate.from_template(
+#     """
+#         You are a helpful friendly assistant. Use the following instructions to answer the question at the end.
+#         Instructions:
+#         1. Use the context and/or chat history to answer the question.
+#         2. If you dont find context useful to answer the question then go for chat history and if that is also not useful then you may use both context and chat history to answer the question. 
+#         3. User may provide you with some information or may be that information can be present in the chat history which may be useful to answer the question. In this case, respond accordingly instead of saying 'I don't know'.
+#         4. If you dont find answer in context or chat history, you should respond with 'I don't know'.
+#         5. Start your answer with "Answer:".
+#         6. Mention metadata info only at the bottom of answer such as source along with their page number in format [source: source, page: page_label].
+        
+#         Chat History: {chat_history}
+        
+#         Context: {context}
+
+#         Question: {question}
+        
+#         =================================>
+#         Answer: 
+#         """
+#     # ,input_variables=["context", "query"],
+# )
+
+# prompt_ = ChatPromptTemplate.from_template(
+#     """
+#         You are a helpful friendly assistant. Use the following instructions to answer the question at the end.
+#         Instructions:
+#         1. Use the context to answer the question.
+#         2. If you don't know the answer, say "I don't know".
+#         5. Start your answer with "Answer:".
+#         6. Mention metadata info only at the bottom of answer such as source along with their page number in format [source: source, page: page_label].
+        
+#         Chat History: {chat_history}
+        
+#         Context: {context}
+
+#         Question: {question}
+        
+#         =================================>
+#         Answer: 
+#         """
+#     # ,input_variables=["context", "query"],
+# )
